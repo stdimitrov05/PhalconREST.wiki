@@ -9,6 +9,7 @@ To get started with PhalconREST with Docker Compose and Reverse Proxy, follow th
 * Clone the PhalconREST repository: git clone https://github.com/stdimitrov05/PhalconREST.git
 * Change directory to the project root: cd PhalconREST
 * Edit the etc/hosts file and add the following line: 127.0.0.1 api.example.com
+* Generate self-signed SSL certificates with OpenSSL: openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout etc/ssl/private/api.example.com.key -out etc/ssl/certs/api.example.com.crt
 * Build and start the application and its dependencies: docker-compose up -d
 * Access the API at http://api.example.com/
 
