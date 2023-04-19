@@ -2,4 +2,7 @@ Thanks for using PhalconREST! We hope this project helps you build your RESTful 
 
 Contributions are always welcome! If you would like to contribute to the project, please refer to our CONTRIBUTING.md file for more information on how to get started.
 
-License: [MIT](https://github.com/stdimitrov05/PhalconREST/blob/main/LICENSE)
+Love ❤️ stdimitrov05 
+
+
+
