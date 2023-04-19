@@ -1,8 +1,0 @@
-Home
-Installation
-Configuration
-Usage
-API Documentation
-Contributing
-Security
-License
