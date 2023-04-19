@@ -1,0 +1,4 @@
+# PhalconREST with Docker Compose
+ PhalconREST is an empty project for building RESTful APIs using the Phalcon PHP framework. In this setup, we will be using Docker Compose to run the application and its dependencies in isolated containers. This project is intended to be used as a starting point for building custom APIs.
+
+![Phalcon ](https://www.google.com/search?q=phalcon&client=tablet-android-samsung-ss&prmd=inv&sxsrf=APwXEdcXSxgjhYDoWEdeW7foT0R_FtW7BA:1681911068516&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiii6H-hrb-AhUpbPEDHd3YA9IQ_AUoAXoECAIQAQ&biw=1280&bih=800&dpr=1.5#imgrc=4-tfRrq3rnCpaM&lnspr=W10=)
